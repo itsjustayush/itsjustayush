@@ -9,10 +9,7 @@ I'm a 17-year-old student, developer, designer and photographer based in Barrack
 
 <p align="center">
   <a href="https://itsjustayushbio.vercel.app/?embed=1" target="_blank" rel="noreferrer">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=itsjustayush&show_icons=true&hide_border=true&bg_color=00000000&title_color=B7F54A&icon_color=B7F54A&text_color=E6F1E6&ring_color=B7F54A" alt="Ayush's live GitHub statistics" />
-  </a>
-  <a href="https://itsjustayushbio.vercel.app/?embed=1" target="_blank" rel="noreferrer">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsjustayush&layout=compact&hide_border=true&bg_color=00000000&title_color=B7F54A&text_color=E6F1E6" alt="Ayush's most used GitHub languages" />
+    <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=itsjustayush&theme=github_dark" alt="Ayush's live GitHub profile summary" />
   </a>
 </p>
 
