@@ -5,6 +5,25 @@ I'm a 17-year-old student, developer, designer and photographer based in Barrack
 
 <img width="1918" height="967" alt="image" src="https://github.com/user-attachments/assets/61863a68-3233-4859-9695-c84780c6cdc2" />
 
+## ⌁ Live GitHub Pulse
+
+<p align="center">
+  <a href="https://itsjustayushbio.vercel.app/?embed=1" target="_blank" rel="noreferrer">
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=itsjustayush&show_icons=true&hide_border=true&bg_color=00000000&title_color=B7F54A&icon_color=B7F54A&text_color=E6F1E6&ring_color=B7F54A" alt="Ayush's live GitHub statistics" />
+  </a>
+  <a href="https://itsjustayushbio.vercel.app/?embed=1" target="_blank" rel="noreferrer">
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsjustayush&layout=compact&hide_border=true&bg_color=00000000&title_color=B7F54A&text_color=E6F1E6" alt="Ayush's most used GitHub languages" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://itsjustayushbio.vercel.app/?embed=1" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Open%20the%20interactive%20live%20workbench-B7F54A?style=for-the-badge&logo=github&logoColor=111709" alt="Open Ayush's interactive live GitHub workbench" />
+  </a>
+</p>
+
+<p align="center"><sub>Public GitHub statistics refresh automatically. Open the live workbench for the interactive activity view.</sub></p>
+
 ### 👨‍💻 What I do
 * 🔭 **Currently working on:** Refining my personal portfolio website and building modern glassmorphic UIs.
 * 🌱 **Currently learning:** Balancing school and personal projects.
