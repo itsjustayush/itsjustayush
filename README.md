@@ -39,7 +39,7 @@ I'm a 17-year-old student, developer, designer, vibe-coder and photographer base
 * 🎧 **Vibe:** My Spotify is usually looping tracks like *Closer* or spinning Harry Styles while I work.
 
 ### 📫 Let's Connect!
-* **Email:** [info.cometlabs@gmail.com](mailto:info.cometlabs@gmail.com)
+* **Email:** [itsjustayush.dev@gmail.com](mailto:itsjustayush.dev@gmail.com)
 * **Portfolio:** [itsjustayush](https://itsjustayush.vercel.app) *(Building in progress!)* and [ayuvibee](ayuvibee.vercel.app)
 
 
